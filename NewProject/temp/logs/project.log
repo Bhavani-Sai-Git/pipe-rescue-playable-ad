@@ -1,0 +1,24 @@
+6-9-2026 14:32:43 - warn: Request timeout, aborting...
+6-9-2026 14:32:43 - warn: Failed to connect to login server: socket hang up
+6-9-2026 14:32:54 - log: Load engine in C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine
+6-9-2026 14:32:54 - log: Register native engine in C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\native
+6-9-2026 14:32:56 - log: Request namespace: device-list
+6-9-2026 14:33:41 - error: msg not exist!Error: msg not exist!
+    at C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\extension\cocos-service\service\pages\index.js:1:21575
+    at new Promise (<anonymous>)
+    at Object.pluginMsg (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\extension\cocos-service\service\pages\index.js:1:21460)
+    at C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\node_modules\@editor\panel\lib\element.ccc:1:5083
+    at new Promise (<anonymous>)
+    at EventEmitter.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\node_modules\@editor\panel\lib\element.ccc:1:5044)
+    at EventEmitter.emit (node:events:519:28)
+    at IpcRenderer.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\node_modules\@base\electron-base-ipc\dist\renderer.ccc:1:3858)
+    at IpcRenderer.emit (node:events:519:28)
+    at Object.onMessage (node:electron/js2c/renderer_init:2:8837)
+6-9-2026 14:33:54 - log: [Scene] meshopt wasm decoder initialized
+6-9-2026 14:33:54 - log: [Scene] [bullet]:bullet wasm lib loaded.
+6-9-2026 14:33:54 - log: [Scene] [box2d]:box2d wasm lib loaded.
+6-9-2026 14:33:54 - log: [Scene] [PHYSICS]: using builtin.
+6-9-2026 14:33:54 - log: [Scene] Cocos Creator v3.8.8
+6-9-2026 14:33:54 - log: [Scene] Using custom pipeline: Builtin
+6-9-2026 14:33:54 - log: [Scene] [PHYSICS]: switch from builtin to bullet.
+6-9-2026 14:33:54 - log: [Scene] [PHYSICS2D]: switch from builtin to box2d.
